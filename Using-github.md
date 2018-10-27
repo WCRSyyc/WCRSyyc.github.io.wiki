@@ -10,7 +10,7 @@ Summary.  Follow footnote (and other) links for more details.
 * local repository <sup id="bfn_lcrp">[3](#fn_lcrp)</sup> ¦ tools <sup id="bfn_gtls">[4](#fn_gtls)</sup>
   * clone repository to work with <sup id="bfn_clnrp">[5](#fn_clnrp)</sup>
     * alternately, fork a repository, then clone the fork <sup id="bfn_frkrp">[6](#fn_frlrp)</sup>
-  * [[working with a local repository|using-git]]
+  * [[working with a local repository|Using-git]]
 
 ### Footnotes:
 * <a name="fn_dshb"></a>[(<sup>1</sup>)](#bfn_dshb) The user name at the top of the left column of the [github](https://github.com) [login page](#ref_lgnpg) is a drop down.  Select `WCRSyyc` from that. [↩](#bfn_dshb)
