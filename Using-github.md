@@ -1,21 +1,23 @@
 ## Working with wcrsyyc on github
 
-Summary.  Follow footnote (and other) links for more details.
+Summary.  Follow footnote (and other) links for additional details.
 
 * web browser
   * login to [github](https://github.com)
-  * change dashboard context to WCRSyyc <sup id="bfn_dshb">[1](#fn_dshb)</sup>
-  * choose repository to work with <sup id="bfn_repo">[2](#fn_repo)</sup>
-    * Browse issues ¦ add issues ¦ add comments ¦ browse wiki ¦ add to and change wiki content ¦ Fork repository
+  * change [dashboard](https://help.github.com/articles/github-glossary/#dashboard) context to WCRSyyc <sup id="bfn_dshb">[1](#fn_dshb)</sup>
+  * choose [repository](https://help.github.com/articles/github-glossary/#repository) to work with <sup id="bfn_repo">[2](#fn_repo)</sup>
+    * Browse [issues](https://help.github.com/articles/github-glossary/#issue) ¦ add issues ¦ add comments ¦ browse wiki ¦ add to and change wiki content ¦ [Fork](https://help.github.com/articles/github-glossary/#fork) repository
+  * [Learning more](https://help.github.com/articles/git-and-github-learning-resources/)
+    * [github learning lab](https://lab.github.com/)
 * local repository <sup id="bfn_lcrp">[3](#fn_lcrp)</sup> ¦ tools <sup id="bfn_gtls">[4](#fn_gtls)</sup>
-  * clone repository to work with <sup id="bfn_clnrp">[5](#fn_clnrp)</sup>
-    * alternately, fork a repository, then clone the fork <sup id="bfn_frkrp">[6](#fn_frlrp)</sup>
+  * [clone](https://help.github.com/articles/github-glossary/#clone) repository to work with <sup id="bfn_clnrp">[5](#fn_clnrp)</sup>
+    * alternately, [fork](https://help.github.com/articles/github-glossary/#fork) a repository, then clone the fork <sup id="bfn_frkrp">[6](#fn_frlrp)</sup>
   * [[working with a local repository|Using-git]]
 
 ### Footnotes:
 * <a name="fn_dshb"></a>[(<sup>1</sup>)](#bfn_dshb) The user name at the top of the left column of the [github](https://github.com) [login page](#ref_lgnpg) is a drop down.  Select `WCRSyyc` from that. [↩](#bfn_dshb)
 
-* <a name="fn_repo"></a>[(<sup>2</sup>)](#bfn_repo) A few repositories are pinned at the top of the [Western Canadian Robotics Society](https://github.com/WCRSyyc) organization page.  Links to others are shown below that.  Click a link to go to [the root](#ref_rppg) (code tab) for the repository [↩](#bfn_repo)
+* <a name="fn_repo"></a>[(<sup>2</sup>)](#bfn_repo) A few repositories are pinned at the top of the [Western Canadian Robotics Society](https://github.com/WCRSyyc) [organization](https://help.github.com/articles/github-glossary/#organizations) page.  Links to others are shown below that.  Click a link to go to [the root](#ref_rppg) (code tab) for the repository [↩](#bfn_repo)
 
 * <a name="fn_lcrp"></a>[(<sup>3</sup>)](#bfn_lcrp) A `local repository` is one stored on your own computer.  This can be completely standalone with no external references.  It can also be a copy of one from [github](https://github.com) (or elsewhere), that can be modified locally, and synchronized with the external copy.  For wcrs repositories, the most convenient approach is to first create a new repository for the [WCRSyyc](https://github.com/WCRSyyc) organization, then clone that (nearly) empty repository to work with locally.  It is also possible to create any empty local repository, then associate it with an empty github repository later.  That is a bit more involved [↩](#bfn_lcrp)
 
@@ -50,6 +52,6 @@ Alternatively, you can click on one of the repository names to go directly to th
 
 On a repository home page, the row below the [breadcrumb](https://en.wikipedia.org/wiki/Breadcrumb_(navigation)) path shows tabs to different views available in that specific repository.  The `Code` view shows actual files and folders that are part of the repository with the content of the `README.md` file at the bottom.  The other main views (tabs) for typical usage are `Issues` and `Wiki`.  Assuming those are enabled for the repository.
 
-The `Issues` tab is the place to go to see, add to, comment on, or manage any problems or questions related to the repository.  Anyone that has a github account, and has the path (URL) to the repository can add or comment on issues here.  Users with more privileges can act as moderators to the content.
+The `Issues` tab is the place to go to, see, add to, comment on, or manage any problems or questions related to the repository.  Anyone that has a github account, and has the path (URL) to the repository can add or comment on issues here.  Users with more privileges can act as moderators to the content.
 
 The `Wiki` tab contains information that can be, with appropriate authorizations, changed interactively from a web browser.  Anyone with a github account can view wiki information for any public repository.  All WCRSyyc repositories are public.  Private repositories on github need a paid account.  To get access to make changes to the wiki content, ask us through [email](mailto:info@robotgames.com), in person at a Saturday morning gathering at the Museum, on [Facebook](https://www.facebook.com/WCRS.YYC/), or by posting an [issue](https://github.com/WCRSyyc/WCRSyyc.github.io/issues) [↩](#fn_repo)

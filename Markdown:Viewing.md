@@ -28,6 +28,13 @@ Summary: Firefox defaults to using the regional encoding defined for the operati
 
 Once the addon is displaying a file in Firefox, the standard browser tools can be use to print it, or `print to file`, to create a PDF version.  The addon has the ability to provide custom css to tweak how the content is formatted.  It does a good enough job out of the box that there is no incentive to tune it for github.
 
+Markdown files can be opened from a terminal window using:
+```
+firefox «file».md
+firefox file:«file».md
+```
+The `file:` prefix is needed if «file» contains a `:` character.  Files can also be opened using the normal firefox menu system `File ¦ Open File…` and browsing to the file location.
+
 ## grip (GitHub Readme Instant Preview)
 
 Another method to display local markdown files approximately the way they would look on github, is the [grip application](https://github.com/joeyespo/grip).  This runs a small server on the local machine, and uses the github api to render the content locally.  Because of that, it only works when an Internet connection is available.  It does not store anything on github.  It just uses the code there to convert the markdown to html for display.  Since it uses the actual github code, it **should** do a very good job.  I have found though that it handles a few borderline cases differently than github.  However, if it looks _right_ using grip, it is very likely to be close to what github will show.  Within the limitations of where on github the content will end up.  grip will display gfm tables, but if that is pasted into a wiki page, the table may show as only text, not a table.  The wiki pages are a little bit fussier than grip, which in turn is a little fussier than the what github uses to display readme files and content on github.io.
@@ -52,3 +59,4 @@ My testing says grip does not produce a perfect replica of github formatting.  I
 * if the header matches the justification columns, but later rows have more columns, grip does not display the additional columns.  github does.
 * a blank table row (a table row with only whitespace, like `| |`) is shown vertically compressed by grip, github shows it the same height as a row with short text strings
   * work around that by using `|&nbsp;|` instead.  That forces a non-breaking space character, which return the row to full height.  Inspecting the result of what github actually does shows that that is what it does.  A non-breaking space character is automatically inserted in every blank cell of the table.
+* grip does not handle links to anchors in the same page.  This means no testing of things like in page footnote links.  This *does* work in the firefox markdown viewer.

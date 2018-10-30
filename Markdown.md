@@ -1,4 +1,4 @@
-A lot of the documentation we do for and within the WCRS repositories is done with markdown.  This page, and those it links to, are intended to provide some assistance for working with markdown documents, locally on your computer, as well as on github, or other places.
+A lot of the documentation we do for, and within, the WCRS repositories is done with [markdown](https://help.github.com/articles/github-glossary/#markdown).  This page, and those it links to, are intended to provide some assistance for working with markdown documents, locally on your computer, as well as on github, or other places.
 
 From the [wikipedia article](https://en.wikipedia.org/wiki/Markdown):
 > Markdown is a lightweight markup language with plain text formatting syntax. … Markdown is often used to format readme files, for writing messages in online discussion forums, and to create rich text using a plain text editor.
